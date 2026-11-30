@@ -1,0 +1,8 @@
+== 2026-11-29 03:50:42 conflict test: controller held RIGHT, ESP32 override sends LEFT for 5 s (max drive, no series resistor)
+LEFT: driven=44 wrong=0 mask=000000 sent=3CAB2C read=3CAB2C
+LEFT: driven=50 wrong=0 mask=000000 sent=3CAB2C read=3CAB2C
+LEFT: driven=50 wrong=0 mask=000000 sent=3CAB2C read=3CAB2C
+LEFT: driven=50 wrong=0 mask=000000 sent=3CAB2C read=3CAB2C
+LEFT: driven=50 wrong=0 mask=000000 sent=3CAB2C read=3CAB2C
+released: driven=7 wrong=0 mask=000000 sent=3CAB2C read=3CAB2C
+observed by user: wheels went LEFT for the 5 s, then RIGHT once the ESP32 released. ESP32 overrides the controller.
